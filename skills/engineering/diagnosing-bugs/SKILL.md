@@ -17,6 +17,8 @@ If the redacted output is not enough to diagnose the bug, say so and ask the use
 
 ## Phase 1: Build a feedback loop
 
+**Preserve the reported scenario.** Record the user's goal, the entry point and trigger, what they observed and what they expected. Use details already available. Clarify any missing distinction that would change the reproduction. Keep one concrete case for the final rerun.
+
 **This is the skill.** Everything else is mechanical. If you have a **tight** pass/fail signal for the bug (one that goes red on _this_ bug), you will find the cause; bisection, hypothesis-testing, and instrumentation all just consume it. If you don't have one, no amount of staring at code will save you.
 
 Spend disproportionate effort here. **Be aggressive. Be creative. Refuse to give up.**
@@ -126,6 +128,8 @@ If a correct seam exists:
 3. Apply the fix.
 4. Watch it pass.
 5. Re-run the Phase 1 feedback loop against the original (un-minimised) scenario.
+
+**When the loop already produces JUnit XML**, keep separate before and after reports. Use the [local reproduction checker](scripts/REPRO.md) in this fork when Python 3.10+ is available. Match an exact test identity and a distinctive non-sensitive marker in the failure message. For flaky cases set minimum red and green counts in advance. Report the observed counts, including skips, retries and unrelated failures. A missing test, different failure or inconclusive result leaves verification open. If the runner cannot supply that signal, inspect the original reproducer directly and state the limitation. Keep raw reports private.
 
 ## Phase 6: Cleanup
 
