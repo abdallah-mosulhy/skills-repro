@@ -1,3 +1,27 @@
+# Skills with reproduction checks
+
+An independent MIT-licensed fork of [Matt Pocock's skills](https://github.com/mattpocock/skills). This version extends [diagnosing-bugs](skills/engineering/diagnosing-bugs/SKILL.md) with a local JUnit comparison tool for intermittent defects and misleading test results.
+
+[Download the extended skill](https://github.com/abdallah-mosulhy/skills-repro/releases/download/repro-v1.0.0/diagnosing-bugs-repro.zip) · [Try your own reports](skills/engineering/diagnosing-bugs/scripts/REPRO.md) · [العربية](skills/engineering/diagnosing-bugs/scripts/REPRO.ar.md)
+
+Run the offline demo from this checkout with Python 3.10+.
+
+```sh
+python skills/engineering/diagnosing-bugs/scripts/repro_check.py demo
+```
+
+| Before | After | Report |
+| --- | --- | --- |
+| Target failure | Same assertion fails | Still reproduces |
+| Target failure | Test skipped or failed differently | Inconclusive |
+| Target failure | Same test passes | Observed transition |
+
+Use the ZIP to try the modified skill in an isolated skills directory. It has the same skill name as the original. Avoid overwriting an existing installation. The upstream links below install the original collection. This fork adds 19 automated checks and English and Arabic instructions. No model or hosted service is needed for the comparison.
+
+Original work © 2026 Matt Pocock. Independent additions © 2026 Abdallah Mosulhy. [MIT](LICENSE).
+
+---
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
