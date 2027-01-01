@@ -2,7 +2,11 @@
 
 An independent MIT-licensed fork of [Matt Pocock's skills](https://github.com/mattpocock/skills). This version extends [diagnosing-bugs](skills/engineering/diagnosing-bugs/SKILL.md) with a local JUnit comparison tool for intermittent defects and misleading test results.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#skills-repro) · [Downloads](https://github.com/abdallah-mosulhy/skills-repro/releases/latest) · No sign-in
+
 [Download the extended skill](https://github.com/abdallah-mosulhy/skills-repro/releases/download/repro-v1.0.0/diagnosing-bugs-repro.zip) · [Try your own reports](skills/engineering/diagnosing-bugs/scripts/REPRO.md) · [العربية](skills/engineering/diagnosing-bugs/scripts/REPRO.ar.md)
+
+[![Target test failed → Inspect next JUnit run → Check for skips](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#skills-repro)
 
 Run the offline demo from this checkout with Python 3.10+.
 
@@ -288,3 +292,8 @@ General workflow tools, not code-specific.
 
 - **[grilling](./skills/productivity/grilling/SKILL.md)**: Interview the user relentlessly about a plan, decision, or idea until every branch of the design tree is resolved. The reusable interview primitive behind `grill-me`, `grill-with-docs`, `triage`, `wayfinder` and `improve-codebase-architecture`.
 - **[writing-for-agents](./skills/productivity/writing-for-agents/SKILL.md)**: Writing documents for agents: skills, AGENTS.md/CLAUDE.md, and any doc an agent reaches by a pointer.
+
+## Related tools
+
+- [Skill Eval Rescue](https://github.com/abdallah-mosulhy/skill-eval-rescue) — Catch missed skill requests and regressions hidden by averages.
+- [Superpowers Evidence](https://github.com/abdallah-mosulhy/superpowers-evidence) — Check an agent’s completion claims against the actual Git diff.
